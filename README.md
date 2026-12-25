@@ -8,6 +8,8 @@ keys for the AI services you like.
 
 ![The editor: the script as speech bubbles, a live preview and caption styles](docs/images/editor.png)
 
+![Four moments from a finished video: characters talking over gameplay with word-by-word captions](docs/images/video.jpg)
+
 ## What it does
 
 - **Writes scripts** from an idea, an article or your notes, in any language your model speaks. Then
@@ -84,6 +86,9 @@ and [SECURITY.md](SECURITY.md) explains what is protected and what isn't.
 
 Only clone voices with the speaker's permission, and only use characters and footage you have the
 rights to. Label AI-made videos where the platform or the law asks for it.
+
+The characters and gameplay in the screenshots belong to their owners, who are not connected to this
+project. They are examples of what you can upload and do not come with Brainrot Lab.
 
 ## Contributing
 

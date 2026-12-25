@@ -32,5 +32,5 @@ This runs the linter, the type checker and every test. Tests never call real AI 
 - Never put a key, or a URL that contains one, in an error or a log.
 - [apps/web/DESIGN.md](apps/web/DESIGN.md) has the colours, type and layout rules for the interface.
 - Interface text is plain, specific and in sentence case.
-- Only add media you made yourself or that is licensed for redistribution. No characters or voices
-  that belong to someone else.
+- Only add media you made yourself or that is licensed for redistribution. Don't add characters, voices
+  or footage that belong to someone else. The README screenshots are the only exception.

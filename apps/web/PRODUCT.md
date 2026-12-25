@@ -42,7 +42,7 @@ A self-hosted studio, released as open source under MIT. Everything stays in one
 
 - `dev/` holds a mock API with original characters and sample projects, usable for screenshots.
 - No testimonials, user counts or benchmarks exist. Do not invent any.
-- Characters or voices belonging to other people must not appear in shipped demo material.
+- Characters or voices belonging to other people must not ship with the app. The README screenshots are the only exception.
 
 ## Product Principles
 
