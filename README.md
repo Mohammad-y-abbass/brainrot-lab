@@ -6,9 +6,9 @@ Brainrot Lab writes the dialogue, gives every character a voice, times the capti
 renders a finished video. Or write every line yourself. It runs on your own computer, with your own
 keys for the AI services you like.
 
-![The editor: the script as speech bubbles, a live preview and caption styles](docs/images/editor.png)
+![The editor: the script as speech bubbles, a live preview and caption styles](docs/images/script-editor.png)
 
-![Four moments from a finished video: characters talking over gameplay with word-by-word captions](docs/images/video.jpg)
+![Four moments from a finished video: characters talking over gameplay with word-by-word captions](docs/images/finished-video.jpg)
 
 ## What it does
 
@@ -40,7 +40,7 @@ pnpm start
 Open http://localhost:3000 and follow the short setup. You need a voice service, a character
 and a gameplay clip to make your first video.
 
-![The home page: type an idea, pick the cast and write the script](docs/images/home.png)
+![The home page: type an idea, pick the cast and write the script](docs/images/home-page.png)
 
 ### With Docker
 
