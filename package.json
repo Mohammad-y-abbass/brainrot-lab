@@ -1,0 +1,28 @@
+{
+  "name": "brainrot-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted studio for AI-written, character-voiced short videos.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "packageManager": "pnpm@11.17.0",
+  "scripts": {
+    "dev": "pnpm --parallel --filter @brainrot-lab/server --filter @brainrot-lab/web dev",
+    "build": "pnpm --filter @brainrot-lab/web build && pnpm --filter @brainrot-lab/server build",
+    "start": "pnpm --filter @brainrot-lab/server start",
+    "test": "pnpm -r --parallel test",
+    "typecheck": "pnpm -r --parallel typecheck",
+    "lint": "biome check .",
+    "format": "biome check --write .",
+    "check": "pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^24.19.5",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

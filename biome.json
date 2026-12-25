@@ -1,0 +1,16 @@
+{
+  "files": {
+    "includes": [
+      "**",
+      "!**/dist",
+      "!**/storage",
+      "!**/coverage",
+      "!**/.impeccable",
+      "!**/DESIGN.md",
+      "!**/*.css"
+    ]
+  },
+  "formatter": { "indentStyle": "space", "indentWidth": 2, "lineWidth": 100 },
+  "javascript": { "formatter": { "quoteStyle": "single" } },
+  "linter": { "enabled": true }
+}

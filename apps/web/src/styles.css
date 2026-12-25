@@ -1,0 +1,157 @@
+@import "tailwindcss";
+@import "@fontsource-variable/geist/wght.css";
+@import "@fontsource-variable/geist-mono/wght.css";
+
+@custom-variant touch (@media (pointer: coarse));
+
+:root { color-scheme: dark; }
+
+@theme {
+  /* True neutrals. Characters and videos bring the colour. */
+  --color-canvas: #0c0c0d;
+  --color-surface: #18181b;
+  --color-sunken: #232327;
+  --color-raised: #2f2f34;
+  --color-raised-hover: #3d3d43;
+  --color-line: #2e2e33;
+  --color-line-strong: #6f6f78;
+
+  --color-ink: #f4f4f5;
+  --color-ink-soft: #b9b9c0;
+  --color-ink-faint: #9a9aa3;
+
+  /* The logo's pink, and the only accent: the main action, what is on, and progress. */
+  --color-accent: #ff8fa8;
+  --color-accent-hover: #ffa6ba;
+  --color-on-accent: #1a0a0e;
+
+  --color-danger: #ff7a5c;
+  --color-danger-soft: #35190f;
+  --color-ok: #7ccf9b;
+  --color-scrim: rgb(0 0 0 / 0.66);
+  --shadow-pop: 0 0 0 1px #35353a, 0 16px 40px -10px rgb(0 0 0 / 0.8);
+
+  --font-sans: "Geist Variable", system-ui, sans-serif;
+  --font-display: "Geist Variable", system-ui, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-xs--line-height: 1.4;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 0.9375rem;
+  --text-base--line-height: 1.5;
+  --text-lg: 1.0625rem;
+  --text-lg--line-height: 1.45;
+  --text-xl: 1.25rem;
+  --text-xl--line-height: 1.3;
+  --text-2xl: 1.375rem;
+  --text-2xl--line-height: 1.2;
+  --text-3xl: 1.75rem;
+  --text-3xl--line-height: 1.1;
+
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-fade: fade 160ms var(--ease-out);
+  --animate-rise: rise 200ms var(--ease-out);
+  --animate-pop-up: pop-up 280ms var(--ease-out);
+  --animate-sheet: sheet 260ms var(--ease-out);
+
+  @keyframes fade {
+    from { opacity: 0; }
+  }
+  @keyframes rise {
+    from { opacity: 0; transform: translateY(8px); }
+  }
+  @keyframes pop-up {
+    from { transform: translateY(60%); }
+  }
+  @keyframes sheet {
+    from { transform: translateY(100%); }
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-line);
+    scrollbar-width: thin;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+    scrollbar-color: var(--color-line-strong) transparent;
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+
+  /* Browsers stop fieldsets from shrinking below their content. */
+  fieldset { min-width: 0; }
+
+  h1, h2 { font-family: var(--font-display); text-wrap: balance; }
+  h3 { text-wrap: balance; }
+  h1, h2, .font-display { font-weight: 600; letter-spacing: -0.022em; }
+
+  button, [role="button"], summary, label:has(input) { cursor: pointer; }
+  :disabled, [aria-disabled="true"] { cursor: not-allowed; }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+
+  ::selection { background: var(--color-accent); color: var(--color-on-accent); }
+
+  input, textarea { caret-color: var(--color-accent); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, ::before, ::after {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+@utility px-gutter {
+  padding-left: max(1rem, env(safe-area-inset-left));
+  padding-right: max(1rem, env(safe-area-inset-right));
+  @media (width >= 48rem) {
+    padding-left: max(2rem, env(safe-area-inset-left));
+    padding-right: max(2rem, env(safe-area-inset-right));
+  }
+}
+@utility scrollbar-none {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+/* iOS zooms the page when a focused field is smaller than 16px. */
+@utility no-zoom {
+  @media (pointer: coarse) { font-size: 1rem; }
+}
+/* Extends the hit area to 44px on touch screens without changing the layout. */
+@utility hit {
+  position: relative;
+  @media (pointer: coarse) {
+    &::after {
+      content: "";
+      position: absolute;
+      inset: 50% auto auto 50%;
+      width: max(100%, 44px);
+      height: max(100%, 44px);
+      transform: translate(-50%, -50%);
+    }
+  }
+}

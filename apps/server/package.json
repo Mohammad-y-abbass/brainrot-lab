@@ -1,0 +1,30 @@
+{
+  "name": "@brainrot-lab/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/main.ts",
+    "build": "esbuild src/main.ts --bundle --platform=node --format=esm --packages=external --alias:@brainrot-lab/shared=../../packages/shared/src/index.ts --sourcemap --outfile=dist/main.js",
+    "start": "node --env-file-if-exists=../../.env dist/main.js",
+    "typecheck": "tsc -p .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@brainrot-lab/shared": "workspace:*",
+    "@expo-google-fonts/anton": "^0.4.2",
+    "@expo-google-fonts/bangers": "^0.4.1",
+    "@expo-google-fonts/montserrat": "^0.4.2",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/multipart": "^10.1.10",
+    "@fastify/rate-limit": "^11.3.1",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16"
+  }
+}

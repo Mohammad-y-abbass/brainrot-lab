@@ -1,0 +1,33 @@
+<svg role="img" aria-label="Brainrot Lab" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g fill="#FF8FA8" stroke="#14161A" stroke-width="6.4" stroke-linejoin="round">
+    <path d="M9.5 33V46a5 5 0 0 0 10 0V54a5.5 5.5 0 0 0 11 0V48a3 3 0 0 1 6 0a4.5 4.5 0 0 0 9 0V46a4.7 4.7 0 0 0 9.4 0V32L46 18H18Z"/>
+    <circle cx="18" cy="24" r="9"/>
+    <circle cx="27" cy="15.5" r="9"/>
+    <circle cx="38" cy="15.5" r="9"/>
+    <circle cx="46.5" cy="24" r="9"/>
+    <circle cx="48" cy="33" r="7.5"/>
+    <circle cx="16.5" cy="33" r="7.5"/>
+  </g>
+  <g fill="#FF8FA8">
+    <path d="M9.5 33V46a5 5 0 0 0 10 0V54a5.5 5.5 0 0 0 11 0V48a3 3 0 0 1 6 0a4.5 4.5 0 0 0 9 0V46a4.7 4.7 0 0 0 9.4 0V32L46 18H18Z"/>
+    <circle cx="18" cy="24" r="9"/>
+    <circle cx="27" cy="15.5" r="9"/>
+    <circle cx="38" cy="15.5" r="9"/>
+    <circle cx="46.5" cy="24" r="9"/>
+    <circle cx="48" cy="33" r="7.5"/>
+    <circle cx="16.5" cy="33" r="7.5"/>
+  </g>
+  <g fill="none" stroke="#E8607F" stroke-width="3" stroke-linecap="round">
+    <path d="M32.5 8.5V18"/>
+    <path d="M24 14q1 5.5-5 6.5"/>
+    <path d="M41 14q-1 5.5 5 6.5"/>
+  </g>
+  <g stroke="#14161A" stroke-width="3" stroke-linejoin="round">
+    <circle cx="23" cy="32" r="7.6" fill="#fff"/>
+    <path d="M15.4 32a7.6 7.6 0 0 1 15.2 0Z" fill="#E8607F"/>
+    <path d="M19.58 32.9h6.84a3.42 3.42 0 0 1-6.84 0Z" fill="#14161A" stroke="none"/>
+    <circle cx="41" cy="32" r="7.6" fill="#fff"/>
+    <path d="M33.4 32a7.6 7.6 0 0 1 15.2 0Z" fill="#E8607F"/>
+    <path d="M37.58 32.9h6.84a3.42 3.42 0 0 1-6.84 0Z" fill="#14161A" stroke="none"/>
+  </g>
+</svg>

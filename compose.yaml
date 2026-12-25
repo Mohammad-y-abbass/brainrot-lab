@@ -1,0 +1,19 @@
+services:
+  brainrot-lab:
+    build: .
+    ports:
+      # Only this computer can connect. To open it to your network, set
+      # BRAINROT_LAB_BIND=0.0.0.0 and BRAINROT_LAB_PASSWORD in .env.
+      - "${BRAINROT_LAB_BIND:-127.0.0.1}:3000:3000"
+    environment:
+      PUBLISHED_HOST: ${BRAINROT_LAB_BIND:-127.0.0.1}
+      BRAINROT_LAB_PASSWORD: ${BRAINROT_LAB_PASSWORD:-}
+      BRAINROT_LAB_SECRET: ${BRAINROT_LAB_SECRET:-}
+      SECURE_COOKIES: ${SECURE_COOKIES:-}
+      ALLOWED_HOSTS: ${ALLOWED_HOSTS:-}
+    volumes:
+      - data:/data
+    restart: unless-stopped
+
+volumes:
+  data:

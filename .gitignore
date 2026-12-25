@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+storage/
+*.log
+*.tsbuildinfo
+.DS_Store
+.env*
+!.env.example
+
+# Local tools
+.claude/
+apps/web/.impeccable/*
+!apps/web/.impeccable/design.json

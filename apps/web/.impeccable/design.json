@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-25T11:34:04Z",
+  "title": "Design System: Brainrot Lab",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Logo Pink",
+        "canonical": "#ff8fa8",
+        "tonalRamp": [
+          "oklch(15% 0.048 6)",
+          "oklch(27% 0.089 6)",
+          "oklch(38% 0.123 6)",
+          "oklch(50% 0.137 6)",
+          "oklch(61% 0.137 6)",
+          "oklch(73% 0.130 6)",
+          "oklch(84% 0.082 6)",
+          "oklch(95% 0.034 6)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Logo Pink, Hover",
+        "canonical": "#ffa6ba",
+        "tonalRamp": [
+          "oklch(15% 0.038 5)",
+          "oklch(27% 0.070 5)",
+          "oklch(38% 0.097 5)",
+          "oklch(50% 0.107 5)",
+          "oklch(61% 0.107 5)",
+          "oklch(73% 0.102 5)",
+          "oklch(84% 0.064 5)",
+          "oklch(95% 0.027 5)"
+        ]
+      },
+      "on-accent": {
+        "role": "primary",
+        "displayName": "Dark Rose",
+        "canonical": "#1a0a0e",
+        "tonalRamp": [
+          "oklch(15% 0.010 5)",
+          "oklch(27% 0.019 5)",
+          "oklch(38% 0.026 5)",
+          "oklch(50% 0.029 5)",
+          "oklch(61% 0.029 5)",
+          "oklch(73% 0.027 5)",
+          "oklch(84% 0.017 5)",
+          "oklch(95% 0.007 5)"
+        ]
+      },
+      "canvas": {
+        "role": "neutral",
+        "displayName": "Canvas",
+        "canonical": "#0c0c0d",
+        "tonalRamp": [
+          "oklch(15% 0.001 286)",
+          "oklch(27% 0.001 286)",
+          "oklch(38% 0.002 286)",
+          "oklch(50% 0.002 286)",
+          "oklch(61% 0.002 286)",
+          "oklch(73% 0.002 286)",
+          "oklch(84% 0.001 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "#18181b",
+        "tonalRamp": [
+          "oklch(15% 0.002 286)",
+          "oklch(27% 0.004 286)",
+          "oklch(38% 0.005 286)",
+          "oklch(50% 0.006 286)",
+          "oklch(61% 0.006 286)",
+          "oklch(73% 0.006 286)",
+          "oklch(84% 0.004 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "sunken": {
+        "role": "neutral",
+        "displayName": "Sunken",
+        "canonical": "#232327",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.005 286)",
+          "oklch(38% 0.007 286)",
+          "oklch(50% 0.007 286)",
+          "oklch(61% 0.007 286)",
+          "oklch(73% 0.007 286)",
+          "oklch(84% 0.004 286)",
+          "oklch(95% 0.002 286)"
+        ]
+      },
+      "raised": {
+        "role": "neutral",
+        "displayName": "Raised",
+        "canonical": "#2f2f34",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.006 286)",
+          "oklch(38% 0.008 286)",
+          "oklch(50% 0.009 286)",
+          "oklch(61% 0.009 286)",
+          "oklch(73% 0.008 286)",
+          "oklch(84% 0.005 286)",
+          "oklch(95% 0.002 286)"
+        ]
+      },
+      "raised-hover": {
+        "role": "neutral",
+        "displayName": "Raised, Hover",
+        "canonical": "#3d3d43",
+        "tonalRamp": [
+          "oklch(15% 0.004 286)",
+          "oklch(27% 0.007 286)",
+          "oklch(38% 0.009 286)",
+          "oklch(50% 0.010 286)",
+          "oklch(61% 0.010 286)",
+          "oklch(73% 0.010 286)",
+          "oklch(84% 0.006 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#2e2e33",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.006 286)",
+          "oklch(38% 0.008 286)",
+          "oklch(50% 0.009 286)",
+          "oklch(61% 0.009 286)",
+          "oklch(73% 0.008 286)",
+          "oklch(84% 0.005 286)",
+          "oklch(95% 0.002 286)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Strong Line",
+        "canonical": "#6f6f78",
+        "tonalRamp": [
+          "oklch(15% 0.005 286)",
+          "oklch(27% 0.009 286)",
+          "oklch(38% 0.012 286)",
+          "oklch(50% 0.014 286)",
+          "oklch(61% 0.014 286)",
+          "oklch(73% 0.013 286)",
+          "oklch(84% 0.008 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#f4f4f5",
+        "tonalRamp": [
+          "oklch(15% 0.000 286)",
+          "oklch(27% 0.001 286)",
+          "oklch(38% 0.001 286)",
+          "oklch(50% 0.001 286)",
+          "oklch(61% 0.001 286)",
+          "oklch(73% 0.001 286)",
+          "oklch(84% 0.001 286)",
+          "oklch(95% 0.000 286)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#b9b9c0",
+        "tonalRamp": [
+          "oklch(15% 0.003 286)",
+          "oklch(27% 0.006 286)",
+          "oklch(38% 0.009 286)",
+          "oklch(50% 0.010 286)",
+          "oklch(61% 0.010 286)",
+          "oklch(73% 0.009 286)",
+          "oklch(84% 0.006 286)",
+          "oklch(95% 0.002 286)"
+        ]
+      },
+      "ink-faint": {
+        "role": "neutral",
+        "displayName": "Faint Ink",
+        "canonical": "#9a9aa3",
+        "tonalRamp": [
+          "oklch(15% 0.005 286)",
+          "oklch(27% 0.008 286)",
+          "oklch(38% 0.012 286)",
+          "oklch(50% 0.013 286)",
+          "oklch(61% 0.013 286)",
+          "oklch(73% 0.012 286)",
+          "oklch(84% 0.008 286)",
+          "oklch(95% 0.003 286)"
+        ]
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger",
+        "canonical": "#ff7a5c",
+        "tonalRamp": [
+          "oklch(15% 0.059 34)",
+          "oklch(27% 0.110 34)",
+          "oklch(38% 0.152 34)",
+          "oklch(50% 0.169 34)",
+          "oklch(61% 0.169 34)",
+          "oklch(73% 0.160 34)",
+          "oklch(84% 0.101 34)",
+          "oklch(95% 0.042 34)"
+        ]
+      },
+      "danger-soft": {
+        "role": "status",
+        "displayName": "Danger Background",
+        "canonical": "#35190f",
+        "tonalRamp": [
+          "oklch(15% 0.017 40)",
+          "oklch(27% 0.031 40)",
+          "oklch(38% 0.043 40)",
+          "oklch(50% 0.048 40)",
+          "oklch(61% 0.048 40)",
+          "oklch(73% 0.046 40)",
+          "oklch(84% 0.029 40)",
+          "oklch(95% 0.012 40)"
+        ]
+      },
+      "ok": {
+        "role": "status",
+        "displayName": "OK",
+        "canonical": "#7ccf9b",
+        "tonalRamp": [
+          "oklch(15% 0.039 155)",
+          "oklch(27% 0.072 155)",
+          "oklch(38% 0.100 155)",
+          "oklch(50% 0.111 155)",
+          "oklch(61% 0.111 155)",
+          "oklch(73% 0.105 155)",
+          "oklch(84% 0.066 155)",
+          "oklch(95% 0.028 155)"
+        ]
+      },
+      "scrim": {
+        "role": "neutral",
+        "displayName": "Scrim",
+        "canonical": "rgb(0 0 0 / 0.66)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The question at the top of the home page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section headings and dialog titles."
+      },
+      "title-small": {
+        "displayName": "Small title",
+        "purpose": "Editor panel headings, the project title and confirmation dialogs."
+      },
+      "body-large": {
+        "displayName": "Large body",
+        "purpose": "Script lines and the box where you write the next one."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Everyday text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels. Hints use the same size at weight 400."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Names under faces, badges and tooltips."
+      },
+      "timecode": {
+        "displayName": "Timecode",
+        "purpose": "Playback time beside the timeline."
+      }
+    },
+    "shadows": [
+      {
+        "name": "pop",
+        "value": "0 0 0 1px #35353a, 0 16px 40px -10px rgb(0 0 0 / 0.8)",
+        "purpose": "Things that float over the page, and the video stage."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "purpose": "Easing for things that appear."
+      },
+      {
+        "name": "fade",
+        "value": "160ms",
+        "purpose": "Menus, tooltips and centred dialogs."
+      },
+      {
+        "name": "rise",
+        "value": "200ms",
+        "purpose": "New suggestions in the script."
+      },
+      {
+        "name": "pop-up",
+        "value": "280ms",
+        "purpose": "Characters sliding up into place."
+      },
+      {
+        "name": "sheet",
+        "value": "260ms",
+        "purpose": "Phone sheets sliding up."
+      },
+      {
+        "name": "state-change",
+        "value": "150ms",
+        "purpose": "Button colour changes."
+      },
+      {
+        "name": "progress",
+        "value": "500ms",
+        "purpose": "Progress bars filling."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "editor-phone-below",
+        "value": "45rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      },
+      {
+        "name": "editor-side-panel",
+        "value": "75rem"
+      },
+      {
+        "name": "xl",
+        "value": "80rem"
+      },
+      {
+        "name": "2xl",
+        "value": "96rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action on a screen or in a dialog.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Render video</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border: 0; border-radius: 10px; font-family: var(--font-sans); font-size: 0.9375rem; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color 150ms, color 150ms; background: var(--color-accent); color: var(--color-on-accent); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; } .ds-btn-primary:hover { background: var(--color-accent-hover); } .ds-btn-primary:disabled { background: var(--color-sunken); color: var(--color-ink-faint); cursor: not-allowed; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "The default button.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\">Try again</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border: 0; border-radius: 10px; font-family: var(--font-sans); font-size: 0.9375rem; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color 150ms, color 150ms; background: var(--color-raised); color: var(--color-ink); } .ds-btn-secondary:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; } .ds-btn-secondary:hover { background: var(--color-raised-hover); }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "For less important actions.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Add source text</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border: 0; border-radius: 10px; font-family: var(--font-sans); font-size: 0.9375rem; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color 150ms, color 150ms; background: transparent; color: var(--color-ink-soft); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; } .ds-btn-ghost:hover { background: var(--color-sunken); color: var(--color-ink); }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Confirms a deletion.",
+      "html": "<button class=\"ds-btn-danger\" type=\"button\">Delete video</button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 40px; padding: 0 16px; border: 0; border-radius: 10px; font-family: var(--font-sans); font-size: 0.9375rem; font-weight: 600; white-space: nowrap; cursor: pointer; transition: background-color 150ms, color 150ms; background: var(--color-danger); color: var(--color-canvas); } .ds-btn-danger:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; } .ds-btn-danger:hover { opacity: 0.9; }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A field with its label above and hint below.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Language</span><input class=\"ds-input\" type=\"text\" value=\"English\"><span class=\"ds-field-hint\">Scripts are written in this language.</span></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; font-family: var(--font-sans); font-size: 0.875rem; color: var(--color-ink); } .ds-field-label { font-weight: 600; } .ds-field-hint { color: var(--color-ink-faint); } .ds-input { height: 40px; padding: 0 12px; border: 1px solid color-mix(in oklab, var(--color-line-strong) 60%, transparent); border-radius: 10px; background: var(--color-canvas); color: var(--color-ink); caret-color: var(--color-accent); font: inherit; font-size: 0.9375rem; transition: border-color 150ms; } .ds-input:hover { border-color: var(--color-line-strong); } .ds-input:focus-visible { border-color: var(--color-ink); outline: 1px solid var(--color-ink); outline-offset: 0; }"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Main links. The current page is raised grey.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a href=\"#\" aria-current=\"page\">Projects</a><a href=\"#\">Videos</a><a href=\"#\">Library</a><a href=\"#\">Settings</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 4px; font-family: var(--font-sans); font-size: 0.9375rem; font-weight: 500; } .ds-nav a { display: flex; align-items: center; height: 36px; padding: 0 12px; border-radius: 8px; color: var(--color-ink-soft); text-decoration: none; transition: background-color 150ms, color 150ms; } .ds-nav a:hover { background: var(--color-surface); color: var(--color-ink); } .ds-nav a[aria-current] { background: var(--color-raised); color: var(--color-ink); } .ds-nav a:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "custom",
+      "refersTo": "nav-link-active",
+      "description": "One choice from a few short options.",
+      "html": "<div class=\"ds-seg\" role=\"group\" aria-label=\"Position\"><button type=\"button\" aria-pressed=\"false\">Top</button><button type=\"button\" aria-pressed=\"true\">Middle</button><button type=\"button\" aria-pressed=\"false\">Bottom</button></div>",
+      "css": ".ds-seg { display: flex; padding: 2px; border-radius: 10px; background: var(--color-sunken); } .ds-seg button { flex: 1; height: 36px; padding: 0 10px; border: 0; border-radius: 8px; background: transparent; color: var(--color-ink-soft); font-family: var(--font-sans); font-size: 0.875rem; font-weight: 500; cursor: pointer; transition: background-color 150ms, color 150ms; } .ds-seg button:hover { color: var(--color-ink); } .ds-seg button[aria-pressed=true] { background: var(--color-raised); color: var(--color-ink); font-weight: 600; } .ds-seg button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }"
+    },
+    {
+      "name": "Cast Face",
+      "kind": "chip",
+      "refersTo": "speaker-chip",
+      "description": "A face you tap to add to the video. Chosen faces get a white ring and a check mark.",
+      "html": "<button class=\"ds-face\" type=\"button\" aria-pressed=\"true\"><span class=\"ds-face-pic\"><svg viewBox=\"0 0 120 170\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"48\" r=\"34\"/><path d=\"M4 170v-22c0-29 22-50 50-50h12c28 0 50 21 50 50v22Z\"/></svg><span class=\"ds-face-check\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></span></span>Dana</button>",
+      "css": ".ds-face { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 72px; padding: 4px 0; border: 0; border-radius: 12px; background: transparent; color: var(--color-ink); font-family: var(--font-sans); font-size: 0.8125rem; font-weight: 600; cursor: pointer; } .ds-face-pic { position: relative; display: block; width: 40px; height: 40px; border-radius: 50%; background: var(--color-raised); outline: 2px solid var(--color-ink); outline-offset: 2px; } .ds-face-pic > svg { display: block; width: 100%; height: 100%; clip-path: circle(50%); fill: var(--color-line-strong); } .ds-face-check { position: absolute; right: -4px; bottom: -4px; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: var(--color-ink); } .ds-face-check svg { width: 12px; height: 12px; fill: none; stroke: var(--color-canvas); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; } .ds-face:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }"
+    },
+    {
+      "name": "Speech Bubble",
+      "kind": "card",
+      "refersTo": "speech-bubble",
+      "description": "A script line. The side and name show who is talking.",
+      "html": "<div class=\"ds-line\"><span class=\"ds-line-name\">Marcus</span><p class=\"ds-bubble\">So is a book, and yet you turn pages.</p></div>",
+      "css": ".ds-line { display: flex; flex-direction: column; align-items: flex-start; font-family: var(--font-sans); } .ds-line-name { margin-bottom: 4px; padding: 0 12px; color: var(--color-ink-soft); font-size: 0.875rem; font-weight: 500; } .ds-bubble { margin: 0; padding: 10px 16px; border-radius: 20px 20px 20px 6px; background: var(--color-surface); color: var(--color-ink); font-size: 1.0625rem; line-height: 1.45; }"
+    },
+    {
+      "name": "Idea Box With Standing Cast",
+      "kind": "custom",
+      "refersTo": "idea-box",
+      "description": "The signature element. The chosen cast stands on the top edge of the box, with no gap.",
+      "html": "<div class=\"ds-idea\"><div class=\"ds-cast\" aria-hidden=\"true\"><svg viewBox=\"0 0 120 170\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"48\" r=\"34\"/><path d=\"M4 170v-22c0-29 22-50 50-50h12c28 0 50 21 50 50v22Z\"/></svg><svg viewBox=\"0 0 120 170\" aria-hidden=\"true\"><circle cx=\"60\" cy=\"48\" r=\"34\"/><path d=\"M4 170v-22c0-29 22-50 50-50h12c28 0 50 21 50 50v22Z\"/></svg></div><div class=\"ds-idea-box\"><p>Two roommates argue about who finished the oat milk</p><div class=\"ds-idea-foot\"><button type=\"button\">Write script</button></div></div></div>",
+      "css": ".ds-idea { font-family: var(--font-sans); } .ds-cast { display: flex; align-items: flex-end; justify-content: flex-end; gap: 8px; height: 96px; padding-right: 32px; overflow: hidden; } .ds-cast svg { display: block; height: 100%; fill: var(--color-line-strong); animation: ds-pop-up 280ms cubic-bezier(0.2, 0.8, 0.2, 1); } .ds-idea-box { border: 1px solid var(--color-line); border-radius: 16px; background: var(--color-surface); } .ds-idea-box p { margin: 0; padding: 24px 28px; color: var(--color-ink-faint); font-size: 1.25rem; line-height: 1.375; } .ds-idea-foot { display: flex; justify-content: flex-end; padding: 14px 24px; border-top: 1px solid var(--color-line); } .ds-idea-foot button { height: 48px; padding: 0 20px; border: 0; border-radius: 12px; background: var(--color-accent); color: var(--color-on-accent); font: inherit; font-size: 1.0625rem; font-weight: 600; cursor: pointer; transition: background-color 150ms; } .ds-idea-foot button:hover { background: var(--color-accent-hover); } .ds-idea-foot button:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; } @keyframes ds-pop-up { from { transform: translateY(60%); } } @media (prefers-reduced-motion: reduce) { .ds-cast svg { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Quiet Studio",
+    "overview": "The app is a dark, plain workspace. Characters, gameplay and finished videos are the loudest things on screen, so everything around them stays grey. The logo's pink is the one accent. It points to the next step, to what is on and to progress.\n\nThere is one dark theme. There is no light mode and no theme switch.\n\nAn earlier version used a loud palette, stripes, a novelty display font and a colour for each character. It was built, tried and rejected. Please do not bring any of that back.",
+    "keyCharacteristics": [
+      "One dark theme with neutral greys.",
+      "One accent: the logo's pink.",
+      "One typeface for nearly all text.",
+      "Selected items turn a lighter grey. Selected pictures get a white ring.",
+      "The chosen cast stands on the top edge of the idea box."
+    ],
+    "rules": [
+      {
+        "name": "The One Accent Rule",
+        "body": "Pink is the only accent in the interface. Do not add a second one, and do not use pink as decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Borrowed Colour Rule",
+        "body": "Any other colour comes from the user's characters, backgrounds and captions. Caption colours belong to the video, not to the interface.",
+        "section": "colors"
+      },
+      {
+        "name": "The Say It Too Rule",
+        "body": "Never rely on colour alone. Errors have text, and chosen faces have a check mark.",
+        "section": "colors"
+      },
+      {
+        "name": "The Mono Rule",
+        "body": "Use Geist Mono only for timecodes and literal setting names, such as `BRAINROT_LAB_PASSWORD`. Other changing numbers stay in Geist with tabular figures, so they do not jump around.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Interface text uses sentence case. Only captions inside a video can be all capitals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Caption Font Rule",
+        "body": "Montserrat, Anton and Bangers are for video captions and their previews. Never use them for the interface.",
+        "section": "typography"
+      },
+      {
+        "name": "The Floating Only Rule",
+        "body": "Use the shadow only for things that float over the page, and for the video stage. Tiles, panels and buttons stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the named colours from `src/styles.css` instead of new hex values.",
+      "Do let the user's characters and videos be the most colourful things on screen.",
+      "Do save pink for the main action, things that are on, progress and AI actions.",
+      "Do use raised grey for selected navigation, tabs, chips and lines, and a white ring for selected pictures.",
+      "Do say what is missing and how to fix it, next to the thing it affects.",
+      "Do check every change on a phone, with a keyboard and with reduced motion."
+    ],
+    "donts": [
+      "Don't add a light mode or a theme switch.",
+      "Don't bring back the colourful version: no loud palette, no stripes and no novelty display font.",
+      "Don't give each character a colour in the interface. Use the face, the name and the side.",
+      "Don't add a second accent colour.",
+      "Don't use Geist Mono for headings, labels or decoration.",
+      "Don't put shadows on panels, tiles or buttons that sit on the page.",
+      "Don't copy the standing cast to other panels."
+    ]
+  }
+}
